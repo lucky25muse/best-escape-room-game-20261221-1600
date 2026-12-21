@@ -1,0 +1,5 @@
+out/
+shots_raw/
+cdp_*/
+node_modules/
+*.log

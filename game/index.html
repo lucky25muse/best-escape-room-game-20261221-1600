@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Keeper's Lock</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #070a0e; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #stage { position: relative; }
+  #game { display: block; background: #0b1016; box-shadow: 0 0 80px rgba(0,0,0,0.85); }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" aria-label="The Keeper's Lock: a one-room escape game. Open three locks on the iron door — a keypad, a wall-safe dial, and a deadbolt — to get out of the lighthouse lamp room."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
